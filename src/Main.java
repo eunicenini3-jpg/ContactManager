@@ -3,6 +3,7 @@ public class Main {
         ContactsManager myContactsManager = new ContactsManager();
         Contact myFriend = new Contact();
         myFriend.name = "Eli";
+        myFriend.phoneNumber = "05 23 69 78 41";
     }
 }
 class ContactsManager {
