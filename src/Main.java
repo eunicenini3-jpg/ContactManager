@@ -47,6 +47,16 @@ public class Main {
             );
         }
 
+        // Recherche d'un contact
+        Contact foundContact = myContactsManager.searchContact("Yasmine");
+
+        // Affichage du numéro trouvé
+        if (foundContact != null) {
+            System.out.println("Numéro trouvé : "
+                    + foundContact.phoneNumber);
+        }
+
+
     }
 }
 
@@ -64,8 +74,16 @@ class ContactsManager {
     void addContact(Contact contact){
         myFriends[friendsCount] = contact;
         friendsCount++; }
-
+    //fonction qui recherche les contact
+    Contact searchContact(String searchName){
+        for(int i=0; i<friendsCount; i++){
+            if(myFriends[i].name.equals(searchName)){
+                return myFriends[i];
+            }
+        }
+        return null;}
 }
+
 class Contact{
     String name;
     String phoneNumber;
